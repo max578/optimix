@@ -220,7 +220,7 @@ optim_problem <- S7::new_class(
     space = opt_space,
     objective = S7::new_property(
       objective_spec,
-      default = objective_deterministic()
+      default = quote(objective_deterministic())
     ),
     maximise = S7::new_property(S7::class_logical, default = FALSE),
     max_evals = S7::new_property(S7::class_numeric, default = NA_real_),
