@@ -69,7 +69,7 @@ as_orchestra_manifest(res)
 #>  @ run_id            : chr "optimix-063f7f4c635c"
 #>  @ method            : chr "optimix:base_optim"
 #>  @ seed              : int NA
-#>  @ params            :'data.frame':  1 obs. of  3 variables:
+#>  @ params            : 'data.frame': 1 obs. of  3 variables:
 #>  .. $ par1 : num 0.5
 #>  .. $ par2 : num 0.5
 #>  .. $ value: num 0
@@ -91,7 +91,7 @@ as_orchestra_manifest(res)
 #>  ..  ..$ uncertainty_available: logi FALSE
 #>  .. - attr(*, "class")= chr "manifest_summary"
 #>  @ consumed_manifests: list()
-#>  @ metadata          :List of 9
+#>  @ metadata          : List of 9
 #>  .. $ derived              : logi FALSE
 #>  .. $ engine               : chr "base_optim"
 #>  .. $ why                  : chr "user-specified"
@@ -101,6 +101,6 @@ as_orchestra_manifest(res)
 #>  .. $ n_modes              : int 1
 #>  .. $ uncertainty_available: logi FALSE
 #>  .. $ solution_map         : NULL
-#>  @ timestamp         : POSIXct[1:1], format: "2026-10-29 03:56:17"
+#>  @ timestamp         : POSIXct[1:1], format: "2026-12-04 02:03:39"
 #>  @ data_hash         : chr "sha256:063f7f4c635cd5292ad0a2a9162d7f6292044017f3ab936eb08bf3e9de7bd995"
 ```
