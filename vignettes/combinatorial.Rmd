@@ -22,7 +22,7 @@ knitr::opts_chunk$set(
 has_ggplot2 <- requireNamespace("ggplot2", quietly = TRUE)
 ```
 
-```{r library}
+```{r library, message = FALSE}
 library(optimix)
 ```
 

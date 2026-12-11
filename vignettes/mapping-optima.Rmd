@@ -25,7 +25,7 @@ has_proxymix <- requireNamespace("proxymix", quietly = TRUE)
 has_ggplot2 <- requireNamespace("ggplot2", quietly = TRUE)
 ```
 
-```{r library}
+```{r library, message = FALSE}
 library(optimix)
 ```
 

@@ -1,5 +1,7 @@
 # optimix (development version)
 
+* Attaching the package prints a message: this is a development release, all
+  exports are experimental, and it is not on CRAN.
 * The package has a logo.
 * README has status badges, and its installation section points to
   r-universe and the public GitHub repository.
