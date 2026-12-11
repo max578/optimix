@@ -356,15 +356,15 @@ sessionInfo()
 #> loaded via a namespace (and not attached):
 #>  [1] mvnfast_0.2.8      gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2    
 #>  [5] Rcpp_1.1.2         cmaes_1.0-12       parallel_4.6.2     dfoptim_2023.1.0  
-#>  [9] jquerylib_0.1.4    systemfonts_1.3.4  scales_1.4.0       textshaping_1.1.0 
-#> [13] yaml_2.3.12        fastmap_1.2.0      ggplot2_4.0.4      R6_2.6.1          
+#>  [9] jquerylib_0.1.4    systemfonts_1.3.6  scales_1.4.0       textshaping_1.1.0 
+#> [13] yaml_2.3.12        fastmap_1.2.0      ggplot2_4.0.5      R6_2.6.1          
 #> [17] labeling_0.4.3     proxymix_0.17.0    isoband_0.3.0      DEoptim_2.2-8     
 #> [21] knitr_1.52         nloptr_2.2.1       desc_1.4.3         bslib_0.12.0      
 #> [25] RColorBrewer_1.1-3 rlang_1.3.0        cachem_1.1.0       xfun_0.63         
-#> [29] fs_2.1.0           DiceKriging_1.6.1  sass_0.5.0         S7_1.0.0          
+#> [29] fs_2.1.0           DiceKriging_1.6.1  sass_0.5.0         S7_1.0.1          
 #> [33] otel_0.3.0         viridisLite_0.4.3  cli_3.6.6          pkgdown_2.2.1     
 #> [37] withr_3.0.3        digest_0.6.39      grid_4.6.2         lifecycle_1.0.5   
-#> [41] DEoptimR_1.2-2     vctrs_0.7.3        GenSA_1.1.15       evaluate_1.0.5    
-#> [45] glue_1.8.1         farver_2.1.2       ragg_1.5.2         rmarkdown_2.32    
+#> [41] DEoptimR_1.2-2     vctrs_0.7.4        GenSA_1.1.15       evaluate_1.0.5    
+#> [45] glue_1.8.1         farver_2.1.2       ragg_1.6.0         rmarkdown_2.32    
 #> [49] tools_4.6.2        htmltools_0.5.9
 ```

@@ -101,6 +101,6 @@ as_orchestra_manifest(res)
 #>  .. $ n_modes              : int 1
 #>  .. $ uncertainty_available: logi FALSE
 #>  .. $ solution_map         : NULL
-#>  @ timestamp         : POSIXct[1:1], format: "2026-12-04 02:03:39"
+#>  @ timestamp         : POSIXct[1:1], format: "2026-12-11 07:00:47"
 #>  @ data_hash         : chr "sha256:063f7f4c635cd5292ad0a2a9162d7f6292044017f3ab936eb08bf3e9de7bd995"
 ```

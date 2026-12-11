@@ -381,15 +381,15 @@ sessionInfo()
 #> 
 #> loaded via a namespace (and not attached):
 #>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     cmaes_1.0-12      
-#>  [5] parallel_4.6.2     dfoptim_2023.1.0   jquerylib_0.1.4    systemfonts_1.3.4 
+#>  [5] parallel_4.6.2     dfoptim_2023.1.0   jquerylib_0.1.4    systemfonts_1.3.6 
 #>  [9] scales_1.4.0       textshaping_1.1.0  yaml_2.3.12        fastmap_1.2.0     
-#> [13] ggplot2_4.0.4      R6_2.6.1           labeling_0.4.3     proxymix_0.17.0   
+#> [13] ggplot2_4.0.5      R6_2.6.1           labeling_0.4.3     proxymix_0.17.0   
 #> [17] DEoptim_2.2-8      knitr_1.52         nloptr_2.2.1       desc_1.4.3        
 #> [21] bslib_0.12.0       RColorBrewer_1.1-3 rlang_1.3.0        cachem_1.1.0      
 #> [25] xfun_0.63          fs_2.1.0           DiceKriging_1.6.1  sass_0.5.0        
-#> [29] S7_1.0.0           otel_0.3.0         viridisLite_0.4.3  cli_3.6.6         
+#> [29] S7_1.0.1           otel_0.3.0         viridisLite_0.4.3  cli_3.6.6         
 #> [33] withr_3.0.3        pkgdown_2.2.1      digest_0.6.39      grid_4.6.2        
-#> [37] lifecycle_1.0.5    DEoptimR_1.2-2     vctrs_0.7.3        GenSA_1.1.15      
-#> [41] evaluate_1.0.5     glue_1.8.1         farver_2.1.2       ragg_1.5.2        
+#> [37] lifecycle_1.0.5    DEoptimR_1.2-2     vctrs_0.7.4        GenSA_1.1.15      
+#> [41] evaluate_1.0.5     glue_1.8.1         farver_2.1.2       ragg_1.6.0        
 #> [45] rmarkdown_2.32     tools_4.6.2        htmltools_0.5.9
 ```
